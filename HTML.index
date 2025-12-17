@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Hoja de Vida - Daniela Eslava</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            background: #ffffff;
+            margin: 40px auto;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        h2 {
+            color: #555;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+
+        p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .info {
+            margin-bottom: 20px;
+        }
+
+        .info span {
+            font-weight: bold;
+            color: #333;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #888;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Daniela Eslava</h1>
+    <p>Diseñadora Gráfica</p>
+
+    <div class="info">
+        <p><span>Teléfono:</span> 300 000 0000</p>
+        <p><span>Email:</span> correo@email.com</p>
+        <p><span>Ciudad:</span> Colombia</p>
+    </div>
+
+    <h2>Perfil Profesional</h2>
+    <p>
+        Diseñadora gráfica creativa y comprometida, con habilidades en diseño visual,
+        branding y contenido digital. Capaz de trabajar en equipo, con enfoque en
+        soluciones visuales funcionales y estéticas.
+    </p>
+
+    <h2>Experiencia Laboral</h2>
+    <p><strong>Diseñadora Gráfica</strong> – Empresa XYZ</p>
+    <p>2023 – 2025</p>
+    <ul>
+        <li>Diseño de piezas gráficas para redes sociales y material publicitario.</li>
+        <li>Apoyo en identidad visual y branding.</li>
+        <li>Trabajo colaborativo con el área comercial.</li>
+    </ul>
+
+    <h2>Formación Académica</h2>
+    <p><strong>Técnica / Profesional en Diseño Gráfico</strong></p>
+    <p>Institución – Año</p>
+
+    <h2>Habilidades</h2>
+    <ul>
+        <li>Adobe Illustrator</li>
+        <li>Adobe Photoshop</li>
+        <li>Creatividad</li>
+        <li>Trabajo en equipo</li>
+        <li>Comunicación visual</li>
+    </ul>
+
+    <h2>Referencias</h2>
+    <p>Disponibles a solicitud.</p>
+
+    <div class="footer">
+        © 2025 - Hoja de Vida
+    </div>
+</div>
+
+</body>
+</html>
